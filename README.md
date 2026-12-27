@@ -9,7 +9,7 @@ gives every answer a status: **ACCEPT**, **REVIEW** (a person checks) or **ABSTA
 
 ## Run the evaluation (no GPU needed)
     python evaluate.py
-It re-scores the saved Patram outputs in `results/` and writes `results/answers_with_status.csv`.
+It re-scores the saved Patram outputs in this repository and writes `answers_with_status.csv`.
 
 To regenerate the outputs you need a GPU and access to the gated model:
     pip install -r requirements-gpu.txt

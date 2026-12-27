@@ -1,0 +1,9 @@
+torch
+transformers==4.57.6
+accelerate
+einops
+huggingface_hub
+datasets
+matplotlib
+pillow
+numpy

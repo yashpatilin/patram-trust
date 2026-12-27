@@ -1,0 +1,682 @@
+[
+ {
+  "case": 100,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "23-12-2026",
+   "crop": "Bajra",
+   "quantity": "14 quintal",
+   "rate": "Rs. 2,150 per quintal",
+   "total_amount": "Rs. 30,100",
+   "deduction": "Rs. 550",
+   "net_amount": "Rs. 29,550"
+  }
+ },
+ {
+  "case": 101,
+  "kind": "blur",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "20-12-2026",
+   "crop": "Paddy",
+   "quantity": "17 quintal",
+   "rate": "Rs. 2,225 per quintal",
+   "total_amount": "Rs. 37,825",
+   "deduction": "Rs. 450",
+   "net_amount": "Rs. 37,375"
+  }
+ },
+ {
+  "case": 102,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "13-12-2026",
+   "crop": "Maize",
+   "quantity": "14 quintal",
+   "rate": "Rs. 2,325 per quintal",
+   "total_amount": "Rs. 32,550",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 31,900"
+  }
+ },
+ {
+  "case": 103,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "23-12-2026",
+   "crop": "Wheat",
+   "quantity": "34 quintal",
+   "rate": "Rs. 2,375 per quintal",
+   "total_amount": "Rs. 80,750",
+   "deduction": "Rs. 750",
+   "net_amount": "Rs. 80,000"
+  }
+ },
+ {
+  "case": 104,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "11-12-2026",
+   "crop": "Wheat",
+   "quantity": "6 quintal",
+   "rate": "Rs. 1,950 per quintal",
+   "total_amount": "Rs. 11,700",
+   "deduction": "Rs. 750",
+   "net_amount": "Rs. 10,950"
+  }
+ },
+ {
+  "case": 105,
+  "kind": "clean",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "17-12-2026",
+   "crop": "Maize",
+   "quantity": "27 quintal",
+   "rate": "Rs. 2,250 per quintal",
+   "total_amount": "Rs. 59,750",
+   "deduction": "Rs. 800",
+   "net_amount": "Rs. 58,950"
+  }
+ },
+ {
+  "case": 106,
+  "kind": "blur",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "02-12-2026",
+   "crop": "Maize",
+   "quantity": "35 quintal",
+   "rate": "Rs. 1,800 per quintal",
+   "total_amount": "Rs. 63,000",
+   "deduction": "Rs. 600",
+   "net_amount": "Rs. 62,400"
+  }
+ },
+ {
+  "case": 107,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "16-12-2026",
+   "crop": "Maize",
+   "quantity": "20 quintal",
+   "rate": "Rs. 2,275 per quintal",
+   "total_amount": "Rs. 45,500",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 44,850"
+  }
+ },
+ {
+  "case": 108,
+  "kind": "low_res",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "13-12-2026",
+   "crop": "Paddy",
+   "quantity": "13 quintal",
+   "rate": "Rs. 2,350 per quintal",
+   "total_amount": "Rs. 31,550",
+   "deduction": "Rs. 850",
+   "net_amount": "Rs. 30,700"
+  }
+ },
+ {
+  "case": 109,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Ravi Kumar",
+   "date": "04-12-2026",
+   "crop": "Paddy",
+   "quantity": "22 quintal",
+   "rate": "Rs. 1,975 per quintal",
+   "total_amount": "Rs. 43,450",
+   "deduction": "Rs. 550",
+   "net_amount": "Rs. 42,900"
+  }
+ },
+ {
+  "case": 110,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "16-12-2026",
+   "crop": "Maize",
+   "quantity": "29 quintal",
+   "rate": "Rs. 2,425 per quintal",
+   "total_amount": "Rs. 70,325",
+   "deduction": "Rs. 850",
+   "net_amount": "Rs. 69,475"
+  }
+ },
+ {
+  "case": 111,
+  "kind": "blur",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "21-12-2026",
+   "crop": "Paddy",
+   "quantity": "18 quintal",
+   "rate": "Rs. 2,050 per quintal",
+   "total_amount": "Rs. 37,900",
+   "deduction": "Rs. 550",
+   "net_amount": "Rs. 37,350"
+  }
+ },
+ {
+  "case": 112,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "14-12-2026",
+   "crop": "Paddy",
+   "quantity": "35 quintal",
+   "rate": "Rs. 2,325 per quintal",
+   "total_amount": "Rs. 81,375",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 80,725"
+  }
+ },
+ {
+  "case": 113,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "01-12-2026",
+   "crop": "Bajra",
+   "quantity": "6 quintal",
+   "rate": "Rs. 2,300 per quintal",
+   "total_amount": "Rs. 13,800",
+   "deduction": "Rs. 850",
+   "net_amount": "Rs. 12,950"
+  }
+ },
+ {
+  "case": 114,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "21-12-2026",
+   "crop": "Wheat",
+   "quantity": "20 quintal",
+   "rate": "Rs. 2,250 per quintal",
+   "total_amount": "Rs. 45,000",
+   "deduction": "Rs. 250",
+   "net_amount": "Rs. 44,750"
+  }
+ },
+ {
+  "case": 115,
+  "kind": "clean",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "18-12-2026",
+   "crop": "Maize",
+   "quantity": "23 quintal",
+   "rate": "Rs. 1,950 per quintal",
+   "total_amount": "Rs. 43,850",
+   "deduction": "Rs. 800",
+   "net_amount": "Rs. 43,050"
+  }
+ },
+ {
+  "case": 116,
+  "kind": "blur",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "16-12-2026",
+   "crop": "Bajra",
+   "quantity": "39 quintal",
+   "rate": "Rs. 2,375 per quintal",
+   "total_amount": "Rs. 91,625",
+   "deduction": "Rs. 400",
+   "net_amount": "Rs. 91,225"
+  }
+ },
+ {
+  "case": 117,
+  "kind": "tilt",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": false,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "23-12-2026",
+   "crop": "Wheat",
+   "quantity": "20 quintal",
+   "rate": "Rs. 1.925 per quintal",
+   "total_amount": "Rs. 38,000",
+   "deduction": "Rs. 300",
+   "net_amount": "Rs. 37,700"
+  }
+ },
+ {
+  "case": 118,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "01-12-2026",
+   "crop": "Maize",
+   "quantity": "16 quintal",
+   "rate": "Rs. 2,025 per quintal",
+   "total_amount": "Rs. 32,400",
+   "deduction": "Rs. 250",
+   "net_amount": "Rs. 32,150"
+  }
+ },
+ {
+  "case": 119,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "04-12-2026",
+   "crop": "Wheat",
+   "quantity": "23 quintal",
+   "rate": "Rs. 1,925 per quintal",
+   "total_amount": "Rs. 44,275",
+   "deduction": "Rs. 750",
+   "net_amount": "Rs. 43,525"
+  }
+ },
+ {
+  "case": 120,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "03-12-2026",
+   "crop": "Maize",
+   "quantity": "37 quintal",
+   "rate": "Rs. 1,975 per quintal",
+   "total_amount": "Rs. 73,075",
+   "deduction": "Rs. 350",
+   "net_amount": "Rs. 72,725"
+  }
+ },
+ {
+  "case": 121,
+  "kind": "blur",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "20-12-2026",
+   "crop": "Paddy",
+   "quantity": "10 quintal",
+   "rate": "Rs. 1,950 per quintal",
+   "total_amount": "Rs. 19,500",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 18,850"
+  }
+ },
+ {
+  "case": 122,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Ravi Kumar",
+   "date": "12-12-2026",
+   "crop": "Paddy",
+   "quantity": "37 quintal",
+   "rate": "Rs. 1,950 per quintal",
+   "total_amount": "Rs. 72,150",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 71,500"
+  }
+ },
+ {
+  "case": 123,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "04-12-2026",
+   "crop": "Wheat",
+   "quantity": "8 quintal",
+   "rate": "Rs. 2,000 per quintal",
+   "total_amount": "Rs. 16,000",
+   "deduction": "Rs. 250",
+   "net_amount": "Rs. 15,750"
+  }
+ },
+ {
+  "case": 124,
+  "kind": "stamp",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": false,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "09-12-2026",
+   "crop": "Maize",
+   "quantity": "22 quintal",
+   "rate": "Rs. 2.225 per quintal",
+   "total_amount": "Rs. 47,950",
+   "deduction": "Rs. 200",
+   "net_amount": "Rs. 47,750"
+  }
+ },
+ {
+  "case": 125,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "19-12-2026",
+   "crop": "Paddy",
+   "quantity": "20 quintal",
+   "rate": "Rs. 1,975 per quintal",
+   "total_amount": "Rs. 39,500",
+   "deduction": "Rs. 850",
+   "net_amount": "Rs. 38,650"
+  }
+ },
+ {
+  "case": 126,
+  "kind": "blur",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "16-12-2026",
+   "crop": "Bajra",
+   "quantity": "8 quintal",
+   "rate": "Rs. 2,250 per quintal",
+   "total_amount": "Rs. 18,000",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 17,350"
+  }
+ },
+ {
+  "case": 127,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Ravi Kumar",
+   "date": "01-12-2026",
+   "crop": "Wheat",
+   "quantity": "7 quintal",
+   "rate": "Rs. 2,275 per quintal",
+   "total_amount": "Rs. 15,925",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 15,275"
+  }
+ },
+ {
+  "case": 128,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "01-12-2026",
+   "crop": "Paddy",
+   "quantity": "20 quintal",
+   "rate": "Rs. 2,100 per quintal",
+   "total_amount": "Rs. 42,000",
+   "deduction": "Rs. 600",
+   "net_amount": "Rs. 41,400"
+  }
+ },
+ {
+  "case": 129,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "21-12-2026",
+   "crop": "Paddy",
+   "quantity": "38 quintal",
+   "rate": "Rs. 2,000 per quintal",
+   "total_amount": "Rs. 76,000",
+   "deduction": "Rs. 200",
+   "net_amount": "Rs. 75,800"
+  }
+ },
+ {
+  "case": 130,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "21-12-2026",
+   "crop": "Bajra",
+   "quantity": "38 quintal",
+   "rate": "Rs. 2,125 per quintal",
+   "total_amount": "Rs. 80,750",
+   "deduction": "Rs. 400",
+   "net_amount": "Rs. 80,350"
+  }
+ },
+ {
+  "case": 131,
+  "kind": "blur",
+  "bad": false,
+  "status": "REVIEW",
+  "ok": false,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "10-12-2026",
+   "crop": "Wheat",
+   "quantity": "25 quintal",
+   "rate": "Rs. 2.075 per quintal",
+   "total_amount": "Rs. 51.875",
+   "deduction": "Rs. 800",
+   "net_amount": "Rs. 51.075"
+  }
+ },
+ {
+  "case": 132,
+  "kind": "tilt",
+  "bad": true,
+  "status": "REVIEW",
+  "ok": true,
+  "read": {
+   "farmer_name": "Ravi Kumar",
+   "date": "10-12-2026",
+   "crop": "Wheat",
+   "quantity": "31 quintal",
+   "rate": "Rs. 1,900 per quintal",
+   "total_amount": "Rs. 58,400",
+   "deduction": "Rs. 500",
+   "net_amount": "Rs. 57,900"
+  }
+ },
+ {
+  "case": 133,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "18-12-2026",
+   "crop": "Wheat",
+   "quantity": "36 quintal",
+   "rate": "Rs. 2,075 per quintal",
+   "total_amount": "Rs. 74,700",
+   "deduction": "Rs. 550",
+   "net_amount": "Rs. 74,150"
+  }
+ },
+ {
+  "case": 134,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "01-12-2026",
+   "crop": "Bajra",
+   "quantity": "35 quintal",
+   "rate": "Rs. 2,200 per quintal",
+   "total_amount": "Rs. 77,000",
+   "deduction": "Rs. 350",
+   "net_amount": "Rs. 76,650"
+  }
+ },
+ {
+  "case": 135,
+  "kind": "clean",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Meena Patil",
+   "date": "10-12-2026",
+   "crop": "Wheat",
+   "quantity": "28 quintal",
+   "rate": "Rs. 2,300 per quintal",
+   "total_amount": "Rs. 64,400",
+   "deduction": "Rs. 700",
+   "net_amount": "Rs. 63,700"
+  }
+ },
+ {
+  "case": 136,
+  "kind": "blur",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "14-12-2026",
+   "crop": "Paddy",
+   "quantity": "32 quintal",
+   "rate": "Rs. 2,200 per quintal",
+   "total_amount": "Rs. 70,400",
+   "deduction": "Rs. 200",
+   "net_amount": "Rs. 70,200"
+  }
+ },
+ {
+  "case": 137,
+  "kind": "tilt",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Sunita Devi",
+   "date": "08-12-2026",
+   "crop": "Bajra",
+   "quantity": "9 quintal",
+   "rate": "Rs. 1,925 per quintal",
+   "total_amount": "Rs. 17,325",
+   "deduction": "Rs. 500",
+   "net_amount": "Rs. 16,825"
+  }
+ },
+ {
+  "case": 138,
+  "kind": "low_res",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "07-12-2026",
+   "crop": "Maize",
+   "quantity": "17 quintal",
+   "rate": "Rs. 2,100 per quintal",
+   "total_amount": "Rs. 35,700",
+   "deduction": "Rs. 550",
+   "net_amount": "Rs. 35,150"
+  }
+ },
+ {
+  "case": 139,
+  "kind": "stamp",
+  "bad": false,
+  "status": "ACCEPT",
+  "ok": true,
+  "read": {
+   "farmer_name": "Harpreet Singh",
+   "date": "18-12-2026",
+   "crop": "Wheat",
+   "quantity": "5 quintal",
+   "rate": "Rs. 2,350 per quintal",
+   "total_amount": "Rs. 11,750",
+   "deduction": "Rs. 650",
+   "net_amount": "Rs. 11,100"
+  }
+ }
+]

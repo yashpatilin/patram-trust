@@ -1,0 +1,329 @@
+source,case,status,reason,scored_correct
+results.json,0,REVIEW,quantity x rate does not match total,True
+results.json,1,ACCEPT,all checks passed,True
+results.json,2,ACCEPT,all checks passed,True
+results.json,3,REVIEW,quantity x rate does not match total,True
+results.json,4,ACCEPT,all checks passed,True
+results.json,5,ACCEPT,all checks passed,True
+results.json,6,ABSTAIN,"could not read ['quantity', 'rate', 'total_amount', 'deduction', 'net_amount']",False
+results.json,7,ACCEPT,all checks passed,True
+results.json,8,REVIEW,quantity x rate does not match total,True
+results.json,9,ACCEPT,all checks passed,True
+results.json,10,ACCEPT,all checks passed,True
+results.json,11,ACCEPT,all checks passed,True
+results.json,12,ACCEPT,all checks passed,True
+results.json,13,ACCEPT,all checks passed,True
+results.json,14,ACCEPT,all checks passed,True
+results.json,15,ACCEPT,all checks passed,True
+results.json,16,ACCEPT,all checks passed,True
+results.json,17,ACCEPT,all checks passed,True
+results.json,18,ACCEPT,all checks passed,True
+results.json,19,REVIEW,quantity x rate does not match total,True
+results.json,20,ACCEPT,all checks passed,True
+results.json,21,ABSTAIN,"could not read ['quantity', 'rate', 'total_amount', 'deduction', 'net_amount']",False
+results.json,22,ACCEPT,all checks passed,True
+results.json,23,ACCEPT,all checks passed,True
+results.json,24,REVIEW,quantity x rate does not match total,True
+results.json,25,ACCEPT,all checks passed,True
+results.json,26,ACCEPT,all checks passed,True
+results.json,27,ACCEPT,all checks passed,True
+results.json,28,ACCEPT,all checks passed,True
+results.json,29,ACCEPT,all checks passed,True
+results.json,30,ACCEPT,all checks passed,True
+results.json,31,ACCEPT,all checks passed,True
+results.json,32,ACCEPT,all checks passed,True
+results.json,33,ACCEPT,all checks passed,True
+results.json,34,REVIEW,quantity x rate does not match total,True
+results.json,35,REVIEW,quantity x rate does not match total,True
+results.json,36,ACCEPT,all checks passed,True
+results.json,37,ACCEPT,all checks passed,True
+results.json,38,ACCEPT,all checks passed,True
+results.json,39,REVIEW,quantity x rate does not match total,True
+results_hard.json,100,ACCEPT,all checks passed,True
+results_hard.json,101,ACCEPT,all checks passed,True
+results_hard.json,102,ACCEPT,all checks passed,True
+results_hard.json,103,ACCEPT,all checks passed,True
+results_hard.json,104,ACCEPT,all checks passed,True
+results_hard.json,105,REVIEW,quantity x rate does not match total,True
+results_hard.json,106,ACCEPT,all checks passed,True
+results_hard.json,107,ACCEPT,all checks passed,True
+results_hard.json,108,REVIEW,quantity x rate does not match total,True
+results_hard.json,109,ACCEPT,all checks passed,True
+results_hard.json,110,ACCEPT,all checks passed,True
+results_hard.json,111,REVIEW,quantity x rate does not match total,True
+results_hard.json,112,ACCEPT,all checks passed,True
+results_hard.json,113,ACCEPT,all checks passed,True
+results_hard.json,114,ACCEPT,all checks passed,True
+results_hard.json,115,REVIEW,quantity x rate does not match total,True
+results_hard.json,116,REVIEW,quantity x rate does not match total,True
+results_hard.json,117,REVIEW,quantity x rate does not match total,False
+results_hard.json,118,ACCEPT,all checks passed,True
+results_hard.json,119,ACCEPT,all checks passed,True
+results_hard.json,120,ACCEPT,all checks passed,True
+results_hard.json,121,ACCEPT,all checks passed,True
+results_hard.json,122,ACCEPT,all checks passed,True
+results_hard.json,123,ACCEPT,all checks passed,True
+results_hard.json,124,REVIEW,quantity x rate does not match total,False
+results_hard.json,125,ACCEPT,all checks passed,True
+results_hard.json,126,ACCEPT,all checks passed,True
+results_hard.json,127,ACCEPT,all checks passed,True
+results_hard.json,128,ACCEPT,all checks passed,True
+results_hard.json,129,ACCEPT,all checks passed,True
+results_hard.json,130,ACCEPT,all checks passed,True
+results_hard.json,131,REVIEW,total - deduction does not match net,False
+results_hard.json,132,REVIEW,quantity x rate does not match total,True
+results_hard.json,133,ACCEPT,all checks passed,True
+results_hard.json,134,ACCEPT,all checks passed,True
+results_hard.json,135,ACCEPT,all checks passed,True
+results_hard.json,136,ACCEPT,all checks passed,True
+results_hard.json,137,ACCEPT,all checks passed,True
+results_hard.json,138,ACCEPT,all checks passed,True
+results_hard.json,139,ACCEPT,all checks passed,True
+cord_validation.json:agree,0,ACCEPT,two readings agree,True
+cord_validation.json:agree,1,ACCEPT,two readings agree,True
+cord_validation.json:agree,2,ACCEPT,two readings agree,True
+cord_validation.json:agree,3,ACCEPT,two readings agree,True
+cord_validation.json:agree,4,ACCEPT,two readings agree,True
+cord_validation.json:agree,5,ACCEPT,two readings agree,True
+cord_validation.json:agree,6,ACCEPT,two readings agree,True
+cord_validation.json:agree,7,ACCEPT,two readings agree,True
+cord_validation.json:agree,8,ACCEPT,two readings agree,True
+cord_validation.json:agree,9,ACCEPT,two readings agree,True
+cord_validation.json:agree,10,ACCEPT,two readings agree,True
+cord_validation.json:agree,11,ACCEPT,two readings agree,True
+cord_validation.json:agree,12,ACCEPT,two readings agree,True
+cord_validation.json:agree,13,ACCEPT,two readings agree,True
+cord_validation.json:agree,14,ACCEPT,two readings agree,True
+cord_validation.json:agree,15,ACCEPT,two readings agree,True
+cord_validation.json:agree,16,ACCEPT,two readings agree,True
+cord_validation.json:agree,17,ACCEPT,two readings agree,True
+cord_validation.json:agree,18,ACCEPT,two readings agree,True
+cord_validation.json:agree,19,ACCEPT,two readings agree,True
+cord_validation.json:agree,20,ACCEPT,two readings agree,True
+cord_validation.json:agree,21,ACCEPT,two readings agree,True
+cord_validation.json:agree,22,ACCEPT,two readings agree,True
+cord_validation.json:agree,23,ACCEPT,two readings agree,True
+cord_validation.json:agree,24,ACCEPT,two readings agree,True
+cord_validation.json:agree,25,ACCEPT,two readings agree,True
+cord_validation.json:agree,26,ACCEPT,two readings agree,True
+cord_validation.json:agree,27,ACCEPT,two readings agree,True
+cord_validation.json:agree,28,ACCEPT,two readings agree,True
+cord_validation.json:maths,0,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,1,REVIEW,maths could not confirm the total,True
+cord_validation.json:maths,2,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,3,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,4,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,5,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,6,REVIEW,maths could not confirm the total,True
+cord_validation.json:maths,7,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,8,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,9,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,10,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,11,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,12,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,13,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,14,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,15,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,16,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,17,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,18,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,19,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,20,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,21,REVIEW,maths could not confirm the total,True
+cord_validation.json:maths,22,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,23,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,24,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,25,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,26,REVIEW,maths could not confirm the total,True
+cord_validation.json:maths,27,ACCEPT,readings agree and maths confirms,True
+cord_validation.json:maths,28,ACCEPT,readings agree and maths confirms,True
+cord_test.json:agree,0,ACCEPT,two readings agree,True
+cord_test.json:agree,1,ACCEPT,two readings agree,True
+cord_test.json:agree,2,ACCEPT,two readings agree,True
+cord_test.json:agree,3,ACCEPT,two readings agree,True
+cord_test.json:agree,4,ACCEPT,two readings agree,True
+cord_test.json:agree,5,ACCEPT,two readings agree,True
+cord_test.json:agree,6,ACCEPT,two readings agree,True
+cord_test.json:agree,7,ACCEPT,two readings agree,True
+cord_test.json:agree,8,ACCEPT,two readings agree,True
+cord_test.json:agree,10,ACCEPT,two readings agree,True
+cord_test.json:agree,11,ACCEPT,two readings agree,True
+cord_test.json:agree,12,ACCEPT,two readings agree,True
+cord_test.json:agree,13,REVIEW,two readings differ,True
+cord_test.json:agree,14,ACCEPT,two readings agree,True
+cord_test.json:agree,15,ACCEPT,two readings agree,True
+cord_test.json:agree,16,ACCEPT,two readings agree,True
+cord_test.json:agree,17,ACCEPT,two readings agree,True
+cord_test.json:agree,18,ACCEPT,two readings agree,True
+cord_test.json:agree,19,ACCEPT,two readings agree,True
+cord_test.json:agree,20,ACCEPT,two readings agree,True
+cord_test.json:agree,21,ACCEPT,two readings agree,True
+cord_test.json:agree,22,ACCEPT,two readings agree,True
+cord_test.json:agree,23,ACCEPT,two readings agree,True
+cord_test.json:agree,24,ACCEPT,two readings agree,True
+cord_test.json:agree,25,ACCEPT,two readings agree,True
+cord_test.json:agree,26,ACCEPT,two readings agree,True
+cord_test.json:agree,27,ACCEPT,two readings agree,True
+cord_test.json:agree,28,ACCEPT,two readings agree,True
+cord_test.json:agree,29,ACCEPT,two readings agree,True
+cord_test.json:agree,30,ACCEPT,two readings agree,True
+cord_test.json:agree,31,ACCEPT,two readings agree,True
+cord_test.json:agree,32,ACCEPT,two readings agree,True
+cord_test.json:agree,33,ACCEPT,two readings agree,True
+cord_test.json:agree,34,ACCEPT,two readings agree,True
+cord_test.json:agree,35,ACCEPT,two readings agree,True
+cord_test.json:agree,36,ACCEPT,two readings agree,True
+cord_test.json:agree,38,ACCEPT,two readings agree,True
+cord_test.json:agree,40,ACCEPT,two readings agree,True
+cord_test.json:agree,41,ACCEPT,two readings agree,True
+cord_test.json:agree,42,ACCEPT,two readings agree,True
+cord_test.json:agree,43,ACCEPT,two readings agree,True
+cord_test.json:agree,44,ACCEPT,two readings agree,True
+cord_test.json:agree,45,ACCEPT,two readings agree,True
+cord_test.json:agree,46,ACCEPT,two readings agree,True
+cord_test.json:agree,47,ACCEPT,two readings agree,True
+cord_test.json:agree,48,ACCEPT,two readings agree,True
+cord_test.json:agree,49,ABSTAIN,no total in first reading,False
+cord_test.json:agree,50,ACCEPT,two readings agree,True
+cord_test.json:agree,51,ACCEPT,two readings agree,True
+cord_test.json:agree,52,REVIEW,two readings differ,False
+cord_test.json:agree,53,ACCEPT,two readings agree,True
+cord_test.json:agree,54,ACCEPT,two readings agree,True
+cord_test.json:agree,55,ACCEPT,two readings agree,True
+cord_test.json:agree,56,ACCEPT,two readings agree,True
+cord_test.json:agree,58,ACCEPT,two readings agree,False
+cord_test.json:agree,59,ACCEPT,two readings agree,True
+cord_test.json:agree,60,ACCEPT,two readings agree,True
+cord_test.json:agree,61,ACCEPT,two readings agree,True
+cord_test.json:agree,62,ACCEPT,two readings agree,True
+cord_test.json:agree,63,ACCEPT,two readings agree,True
+cord_test.json:agree,64,ACCEPT,two readings agree,True
+cord_test.json:agree,65,ACCEPT,two readings agree,True
+cord_test.json:agree,66,ACCEPT,two readings agree,True
+cord_test.json:agree,67,ACCEPT,two readings agree,True
+cord_test.json:agree,68,ACCEPT,two readings agree,True
+cord_test.json:agree,69,ACCEPT,two readings agree,True
+cord_test.json:agree,70,ACCEPT,two readings agree,True
+cord_test.json:agree,71,ACCEPT,two readings agree,False
+cord_test.json:agree,72,ACCEPT,two readings agree,True
+cord_test.json:agree,73,ACCEPT,two readings agree,True
+cord_test.json:agree,74,ACCEPT,two readings agree,True
+cord_test.json:agree,75,ACCEPT,two readings agree,True
+cord_test.json:agree,77,ACCEPT,two readings agree,True
+cord_test.json:agree,78,ACCEPT,two readings agree,True
+cord_test.json:agree,79,REVIEW,two readings differ,False
+cord_test.json:agree,80,ACCEPT,two readings agree,True
+cord_test.json:agree,81,ACCEPT,two readings agree,True
+cord_test.json:agree,82,ACCEPT,two readings agree,True
+cord_test.json:agree,83,ACCEPT,two readings agree,True
+cord_test.json:agree,84,ACCEPT,two readings agree,True
+cord_test.json:agree,85,ACCEPT,two readings agree,True
+cord_test.json:agree,86,ACCEPT,two readings agree,True
+cord_test.json:agree,87,ACCEPT,two readings agree,True
+cord_test.json:agree,88,ACCEPT,two readings agree,True
+cord_test.json:agree,89,ACCEPT,two readings agree,True
+cord_test.json:agree,90,ACCEPT,two readings agree,True
+cord_test.json:agree,91,ACCEPT,two readings agree,True
+cord_test.json:agree,92,ACCEPT,two readings agree,True
+cord_test.json:agree,93,ACCEPT,two readings agree,True
+cord_test.json:agree,94,ACCEPT,two readings agree,True
+cord_test.json:agree,95,ACCEPT,two readings agree,False
+cord_test.json:agree,96,ACCEPT,two readings agree,True
+cord_test.json:agree,97,ACCEPT,two readings agree,True
+cord_test.json:agree,98,ACCEPT,two readings agree,True
+cord_test.json:agree,99,ACCEPT,two readings agree,True
+cord_test.json:maths,0,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,1,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,2,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,3,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,4,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,5,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,6,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,7,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,8,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,10,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,11,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,12,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,13,REVIEW,two readings differ,True
+cord_test.json:maths,14,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,15,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,16,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,17,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,18,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,19,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,20,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,21,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,22,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,23,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,24,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,25,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,26,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,27,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,28,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,29,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,30,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,31,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,32,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,33,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,34,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,35,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,36,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,38,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,40,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,41,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,42,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,43,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,44,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,45,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,46,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,47,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,48,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,49,ABSTAIN,no total in first reading,False
+cord_test.json:maths,50,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,51,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,52,REVIEW,two readings differ,False
+cord_test.json:maths,53,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,54,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,55,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,56,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,58,REVIEW,maths could not confirm the total,False
+cord_test.json:maths,59,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,60,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,61,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,62,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,63,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,64,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,65,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,66,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,67,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,68,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,69,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,70,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,71,REVIEW,maths could not confirm the total,False
+cord_test.json:maths,72,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,73,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,74,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,75,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,77,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,78,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,79,REVIEW,two readings differ,False
+cord_test.json:maths,80,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,81,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,82,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,83,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,84,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,85,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,86,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,87,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,88,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,89,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,90,REVIEW,maths could not confirm the total,True
+cord_test.json:maths,91,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,92,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,93,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,94,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,95,REVIEW,maths could not confirm the total,False
+cord_test.json:maths,96,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,97,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,98,ACCEPT,readings agree and maths confirms,True
+cord_test.json:maths,99,ACCEPT,readings agree and maths confirms,True

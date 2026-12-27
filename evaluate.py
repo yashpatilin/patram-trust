@@ -19,8 +19,9 @@ def line(label, outcomes, total):
     n, ok = len(outcomes), sum(outcomes)
     wrong = n - ok
     note = f"  (95% upper bound on error rate about {3 / n:.1%})" if n and not wrong else ""
+    accuracy = ok / n if n else 0
     print(f"  {label:<28} accepted {n:>3}/{total}  correct {ok:>3}  wrong {wrong}  "
-          f"sent to person {total - n}{note}")
+          f"accuracy {accuracy:6.1%}  sent to person {total - n} ({(total - n) / total:.0%}){note}")
 
 
 for name, title in [("results.json", "Synthetic slips, set 1"),
@@ -30,6 +31,9 @@ for name, title in [("results.json", "Synthetic slips, set 1"),
     line("Patram alone", [r["ok"] for r in rows], len(rows))
     for label, rule in [("Checks, first version", decide_slip_v1), ("Checks, final", decide_slip)]:
         line(label, [r["ok"] for r in rows if rule(r["read"])[0] == "ACCEPT"], len(rows))
+    planted = [r for r in rows if r["bad"]]
+    caught = sum(decide_slip(r["read"])[0] != "ACCEPT" for r in planted)
+    print(f"  Planted wrong totals sent to a person: {caught}/{len(planted)}")
     for r in rows:
         status, reason = decide_slip(r["read"])
         answers.append([name, r["case"], status, reason, r["ok"]])
@@ -55,4 +59,4 @@ with open(RESULTS / "answers_with_status.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["source", "case", "status", "reason", "scored_correct"])
     w.writerows(answers)
-print("\nStatus of every answer written to results/answers_with_status.csv")
+print(f"\nStatus of every answer written to {RESULTS / 'answers_with_status.csv'}")

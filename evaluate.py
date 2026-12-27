@@ -6,6 +6,7 @@ from pathlib import Path
 from rules import decide_receipt, decide_slip, decide_slip_v1, money
 
 RESULTS = Path(__file__).parent / "results"
+if not RESULTS.exists(): RESULTS = RESULTS.parent
 answers = []  # every answer with its status
 
 
